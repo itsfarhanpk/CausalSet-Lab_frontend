@@ -1,0 +1,47 @@
+{
+  "name": "causalset-lab-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "api:types": "openapi-typescript http://localhost:8000/openapi.json -o lib/openapi.ts"
+  },
+  "dependencies": {
+    "@radix-ui/react-slider": "^1.6.3",
+    "@radix-ui/react-slot": "^1.5.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.1",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.0",
+    "plotly.js": "^4.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-plotly.js": "^4.1.0",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/katex": "^0.16.7",
+    "@types/node": "^24.10.1",
+    "@types/plotly.js": "^3.0.15",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/react-plotly.js": "^2.6.4",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.0",
+    "openapi-typescript": "^7.13.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
